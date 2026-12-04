@@ -22,9 +22,20 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 9								
 10								
 
+Circuit diagram:
+
+<img width="766" height="686" alt="image" src="https://github.com/user-attachments/assets/b3e8b457-7064-4c6e-a1b9-442aa3b7ea00" />
+
 
 Simulation Results :
 
+<img width="766" height="682" alt="image" src="https://github.com/user-attachments/assets/103ef7fd-1faa-4d93-9b0b-e8742e8fc632" />
+
+<img width="771" height="678" alt="image" src="https://github.com/user-attachments/assets/d0a32104-31e1-4746-90e0-97918f2ad93c" />
+
+<img width="762" height="678" alt="image" src="https://github.com/user-attachments/assets/1cc8d733-05d8-4b0f-b322-2ad3eec3f661" />
+
+<img width="763" height="673" alt="image" src="https://github.com/user-attachments/assets/99d77aba-d6a8-41b3-8d7b-e4bc5f47df5f" />
 
 
 Calculated / Verified Values:
